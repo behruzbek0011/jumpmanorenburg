@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Jumpman Orenburg</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <img src="images/logo.png" alt="Jumpman Orenburg Логотип">
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">JUMPMAN</span>
+                        <span class="logo-sub">ORENBURG</span>
+                    </div>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="halls.html" class="nav-link">Залы</a>
+                    <a href="products.html" class="nav-link">Товары</a>
+                    <a href="trainers.html" class="nav-link">Тренеры</a>
+                    <a href="contacts.html" class="nav-link active">Контакты</a> 
+                    <a href="cart.html" class="nav-link cart-link">Корзина <span class="cart-count" id="cartCount">0</span></a>
+                    <div class="nav-buttons">
+                        <a href="https://sportpriority.com/app" target="_blank" class="btn-signup">Записаться</a>
+                        <a href="https://vk.com/jumpman_oren" target="_blank" class="vk-button">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <div class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <section class="page-hero parallax">
+        <div class="container">
+            <h1>Контакты</h1>
+            <p>Свяжитесь с нами или посетите один из наших залов</p>
+        </div>
+    </section>
+
+    <section class="contacts-page">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a> / <span>Контакты</span>
+            </div>
+            
+            <div class="contacts-grid">
+                <div class="contact-form-section">
+                    <h2>Написать нам</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Имя *</label>
+                            <input type="text" id="name" name="name" required>
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone">
+                            <div class="error-message" id="phoneError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="hall">Выберите зал</label>
+                            <select id="hall" name="hall">
+                                <option value="">Любой зал</option>
+                                <option value="chkalova">Зал «ЧКАЛОВА»</option>
+                                <option value="krona">Зал «КРОНА»</option>
+                                <option value="stepnoy">Зал «СТЕПНОЙ»</option>
+                                <option value="malaya-zemlya">Зал «МАЛАЯ ЗЕМЛЯ»</option>
+                                <option value="ekodole">Зал «ЭКОДОЛЬЕ»</option>
+                                <option value="mayak">Зал «МАЯК»</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Сообщение *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-section">
+                    <div class="contact-info-card">
+                        <h2>Контактная информация</h2>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Телефон</h3>
+                                <p>+7 (987) 346-72-52</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>info@jumpman-orenburg.ru</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Время работы</h3>
+                                <p>Понедельник - Воскресенье: 9:00 - 22:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Центральный офис</h3>
+                                <p>г. Оренбург, ул. Чкалова, 35/1, ТЦ "Европа Азия"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="halls-contacts">
+                <h2>Контакты залов</h2>
+                
+                <div class="hall-contact-cards">
+                    <div class="hall-contact-card" id="chkalova">
+                        <h3>Зал «ЧКАЛОВА»</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Чкалова 35/1 ТЦ Европа Азия</p>
+                        <p><i class="fas fa-phone"></i> +7 (3532) 12-34-57</p>
+                        <p><i class="fas fa-user"></i> Руководитель: Сармагамбетова Айнура</p>
+                    </div>
+                    
+                    <div class="hall-contact-card" id="krona">
+                        <h3>Зал «КРОНА»</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Проспект звездный 84а, Крона</p>
+                        <p><i class="fas fa-phone"></i> +7 (3532) 12-34-58</p>
+                        <p><i class="fas fa-user"></i> Руководитель: Сармагамбетова Айнура</p>
+                    </div>
+                    
+                    <div class="hall-contact-card" id="stepnoy">
+                        <h3>Зал «СТЕПНОЙ»</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Ул. Диагностики 7</p>
+                        <p><i class="fas fa-phone"></i> +7 (3532) 12-34-59</p>
+                        <p><i class="fas fa-user"></i> Руководитель: Сыпко Евгения</p>
+                    </div>
+                    
+                    <div class="hall-contact-card" id="malaya-zemlya">
+                        <h3>Зал «МАЛАЯ ЗЕМЛЯ»</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Проезд Нижний 5</p>
+                        <p><i class="fas fa-phone"></i> +7 (3532) 12-34-60</p>
+                        <p><i class="fas fa-user"></i> Руководитель: Калимуллина Роксана</p>
+                    </div>
+                    
+                    <div class="hall-contact-card" id="ekodole">
+                        <h3>Зал «ЭКОДОЛЬЕ»</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Пос. Ивановка, Экодолье</p>
+                        <p><i class="fas fa-phone"></i> +7 (3532) 12-34-61</p>
+                        <p><i class="fas fa-user"></i> Руководитель: Шаврина Диана</p>
+                    </div>
+                    
+                    <div class="hall-contact-card" id="mayak">
+                        <h3>Зал «МАЯК»</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Ул. Химическая 2/1</p>
+                        <p><i class="fas fa-phone"></i> +7 (3532) 12-34-62</p>
+                        <p><i class="fas fa-user"></i> Руководитель: Ледовская Маргарита</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <img src="images/logo.png" alt="Jumpman Orenburg Логотип">
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">JUMPMAN</span>
+                            <span class="logo-sub">ORENBURG</span>
+                        </div>
+                    </a>
+                    <p>Современные батутные центры в Оренбурге. Спорт, отдых и развлечения для всей семьи.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="halls.html">Залы</a></li>
+                        <li><a href="products.html">Товары</a></li>
+                        <li><a href="trainers.html">Тренеры</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +7 (987) 346-72-52</li>
+                        <li><i class="fas fa-envelope"></i> info@jumpman-orenburg.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Вс: 9:00-22:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Jumpman Orenburg</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="contactConfirmation">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Сообщение отправлено</h2>
+                <span class="modal-close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Ваше сообщение успешно отправлено! Мы свяжемся с вами в ближайшее время.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary modal-close-btn">Отлично</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

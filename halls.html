@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Залы - Jumpman Orenburg</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <img src="images/logo.png" alt="Jumpman Orenburg Логотип">
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">JUMPMAN</span>
+                        <span class="logo-sub">ORENBURG</span>
+                    </div>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="halls.html" class="nav-link active">Залы</a>
+                    <a href="products.html" class="nav-link">Товары</a>
+                    <a href="trainers.html" class="nav-link">Тренеры</a>
+                    <a href="contacts.html" class="nav-link">Контакты</a>
+                    <a href="cart.html" class="nav-link cart-link">Корзина <span class="cart-count" id="cartCount">0</span></a>
+                    <div class="nav-buttons">
+                        <a href="https://sportpriority.com/app" target="_blank" class="btn-signup">Записаться</a>
+                        <a href="https://vk.com/jumpman_oren" target="_blank" class="vk-button">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <div class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <section class="page-hero parallax">
+        <div class="container">
+            <h1>Наши залы</h1>
+            <p>6 современных батутных центров по всему Оренбургу</p>
+        </div>
+    </section>
+
+    <section class="halls-list">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a> / <span>Залы</span>
+            </div>
+            
+            <div class="hall-card">
+                <div class="hall-image0">
+                    <img src="images/chkalova.jpg" alt="Зал Чкалова Jumpman Orenburg">
+                </div>
+                <div class="hall-info">
+                    <h2>Зал «ЧКАЛОВА»</h2>
+                    <div class="hall-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Чкалова 35/1 тц Европа Азия</span>
+                        <span><i class="fas fa-clock"></i> Пн-Ср-Пт: 12:00-19:00</span>
+                        <span><i class="fas fa-clock"></i> Вт-Чт: 9:00-20:00</span>
+                        <span><i class="fas fa-clock"></i> Воскресенье: 11:00</span>
+                    </div>
+                    <div class="hall-description">
+                        <h3>Руководитель: Сармагамбетова Айнура</h3>
+                        <h4>Тренеры:</h4>
+                        <ul>
+                            <li>Сармагамбетова Айнура</li>
+                            <li>Лукина Регина</li>
+                            <li>Костеникова Мария</li>
+                        </ul>
+                        <p>Самый большой зал в сети. Современное оборудование, поролоновая яма, скалодром.</p>
+                    </div>
+                    <div class="hall-actions">
+                        <a href="contacts.html#chkalova" class="btn btn-small">Контакты</a>
+                        <a href="https://sportpriority.com/app" target="_blank" class="btn btn-primary btn-small">Записаться</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hall-card">
+                <div class="hall-image3">
+                    <img src="images/hall2.jpg" alt="Зал Крона Jumpman Orenburg">
+                </div>
+                <div class="hall-info">
+                    <h2>Зал «КРОНА»</h2>
+                    <div class="hall-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Проспект Звездный 84а, Крона</span>
+                        <span><i class="fas fa-clock"></i> Пн-Ср-Пт: 9:00-22:00</span>
+                        <span><i class="fas fa-clock"></i> Вт-Чт: 8:30-22:00</span>
+                        <span><i class="fas fa-clock"></i> Суббота: 9:00-22:00</span>
+                    </div>
+                    <div class="hall-description">
+                        <h3>Руководитель: Сармагамбетова Айнура</h3>
+                        <h4>Тренеры:</h4>
+                        <ul>
+                            <li>Сармагамбетова Айнура</li>
+                            <li>Потехина Любовь</li>
+                        </ul>
+                        <p>Зал в новом жилом комплексе. Современный дизайн, отдельная зона для детей.</p>
+                    </div>
+                    <div class="hall-actions">
+                        <a href="contacts.html#krona" class="btn btn-small">Контакты</a>
+                        <a href="https://sportpriority.com/app" target="_blank" class="btn btn-primary btn-small">Записаться</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hall-card">
+                <div class="hall-image4">
+                    <img src="images/hall30.avif" alt="Зал Степной Jumpman Orenburg">
+                </div>
+                <div class="hall-info">
+                    <h2>Зал «СТЕПНОЙ»</h2>
+                    <div class="hall-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Ул. Диагностики 7</span>
+                        <span><i class="fas fa-clock"></i> Пн-Вс: 9:00-22:00</span>
+                        
+                    </div>
+                    <div class="hall-description">
+                        <h3>Руководитель и тренер: Сыпко Евгения</h3>
+                        <p>Уютный зал с домашней атмосферой. Идеально подходит для индивидуальных тренировок.</p>
+                    </div>
+                    <div class="hall-actions">
+                        <a href="contacts.html#stepnoy" class="btn btn-small">Контакты</a>
+                        <a href="https://sportpriority.com/app" target="_blank" class="btn btn-primary btn-small">Записаться</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hall-card">
+                <div class="hall-image5">
+                    <img src="images/hall4.jpg" alt="Зал Малая Земля Jumpman Orenburg">
+                </div>
+                <div class="hall-info">
+                    <h2>Зал «МАЛАЯ ЗЕМЛЯ»</h2>
+                    <div class="hall-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Проезд Нижний 5</span>
+                        <span><i class="fas fa-clock"></i> Пн-Вс: 9:00-22:00</span>
+                    </div>
+                    <div class="hall-description">
+                        <h3>Руководитель и тренер: Калимуллина Роксана</h3>
+                        <p>Специализируется на тренировках для детей от 3 лет. Яркий дизайн, безопасное оборудование.</p>
+                    </div>
+                    <div class="hall-actions">
+                        <a href="contacts.html#malaya-zemlya" class="btn btn-small">Контакты</a>
+                        <a href="https://sportpriority.com/app" target="_blank" class="btn btn-primary btn-small">Записаться</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hall-card">
+                <div class="hall-image1">
+                    <img src="images/hall5.jpg" alt="Зал Экодолье Jumpman Orenburg">
+                </div>
+                <div class="hall-info">
+                    <h2>Зал «ЭКОДОЛЬЕ»</h2>
+                    <div class="hall-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Пос. Ивановка, Экодолье</span>
+                        <span><i class="fas fa-clock"></i> Пн-Ср-Пт: 19:00-20:00</span>
+                        <span><i class="fas fa-clock"></i> Суббота: 12:00-20:00</span>
+                    </div>
+                    <div class="hall-description">
+                        <h3>Руководитель и тренер: Шаврина Диана</h3>
+                        <p>Новый зал в экологичном районе. Современное оборудование, система вентиляции.</p>
+                    </div>
+                    <div class="hall-actions">
+                        <a href="contacts.html#ekodole" class="btn btn-small">Контакты</a>
+                        <a href="https://sportpriority.com/app" target="_blank" class="btn btn-primary btn-small">Записаться</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hall-card">
+                <div class="hall-image2">
+                    <img src="images/hall333.jpg" alt="Зал Маяк Jumpman Orenburg">
+                </div>
+                <div class="hall-info">
+                    <h2>Зал «МАЯК»</h2>
+                    <div class="hall-meta">
+                        <span><i class="fas fa-map-marker-alt"></i> Ул. Химическая 2/1</span>
+                        <span><i class="fas fa-clock"></i> Пн-Вс: 9:00-19:00</span>
+                        <span><i class="fas fa-clock"></i> Вт-Чт: 9:00-20:00</span>
+                        <span><i class="fas fa-clock"></i> Суббота: 11:30-20:00</span>
+                    </div>
+                    <div class="hall-description">
+                        <h3>Руководитель и тренер: Ледовская Маргарита</h3>
+                        <p>Зал с панорамными окнами и естественным освещением. Профессиональное оборудование.</p>
+                    </div>
+                    <div class="hall-actions">
+                        <a href="contacts.html#mayak" class="btn btn-small">Контакты</a>
+                        <a href="https://sportpriority.com/app" target="_blank" class="btn btn-primary btn-small">Записаться</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <img src="images/logo.png" alt="Jumpman Orenburg Логотип">
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">JUMPMAN</span>
+                            <span class="logo-sub">ORENBURG</span>
+                        </div>
+                    </a>
+                    <p>Современные батутные центры в Оренбурге. Спорт, отдых и развлечения для всей семьи.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="halls.html">Залы</a></li>
+                        <li><a href="products.html">Товары</a></li>
+                        <li><a href="trainers.html">Тренеры</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +7 (987) 346-72-52</li>
+                        <li><i class="fas fa-envelope"></i> info@jumpman-orenburg.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Вс: 9:00-22:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Jumpman Orenburg</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина - Jumpman Orenburg</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <img src="images/logo.png" alt="Jumpman Orenburg Логотип">
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">JUMPMAN</span>
+                        <span class="logo-sub">ORENBURG</span>
+                    </div>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="halls.html" class="nav-link">Залы</a>
+                    <a href="products.html" class="nav-link">Товары</a>
+                    <a href="trainers.html" class="nav-link">Тренеры</a>
+                    <a href="contacts.html" class="nav-link">Контакты</a>
+                    <a href="cart.html" class="nav-link active cart-link">Корзина <span class="cart-count" id="cartCount">0</span></a>
+                    
+                    <div class="nav-buttons">
+                        <a href="https://sportpriority.com/app" target="_blank" class="btn-signup">Записаться</a>
+                        <a href="https://vk.com/jumpman_oren" target="_blank" class="vk-button">
+                            <i class="fab fa-vk"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <div class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Корзина</h1>
+        </div>
+    </section>
+
+    <section class="cart-page">
+        <div class="container">
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a> / <a href="products.html">Товары</a> / <span>Корзина</span>
+            </div>
+            
+            <div class="cart-container">
+                <div class="cart-items-container">
+                    
+                    <div id="cartPageItems">
+                        <div class="cart-empty-message">
+                            <p>Ваша корзина пуста</p>
+                            <p><a href="products.html">Перейти к товарам →</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="cart-actions">
+                        <a href="products.html" class="btn btn-outline">Продолжить покупки</a>
+                        <button class="btn btn-primary" id="checkoutBtn">Оформить заказ</button>
+                    </div>
+                </div>
+                
+                <div class="cart-summary">
+                    <h2>Итого</h2>
+                    
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Товары:</span>
+                            <span id="summaryItems">0 ₽</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Доставка:</span>
+                            <span>Рассчитывается отдельно</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Общая сумма:</span>
+                            <span id="summaryTotal">0 ₽</span>
+                        </div>
+                    </div>
+                    
+                    <div class="shipping-info">
+                        <h3><i class="fas fa-truck"></i> Информация о доставке</h3>
+                        <p>Производство: Москва</p>
+                        <p>Способы доставки: Озон, СДЭК, ТК КИТ, Самовывоз</p>
+                        <p>Гарантия на оборудование: 12 месяцев</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <img src="images/logo.png" alt="Jumpman Orenburg Логотип">
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">JUMPMAN</span>
+                            <span class="logo-sub">ORENBURG</span>
+                        </div>
+                    </a>
+                    <p>Современные батутные центры в Оренбурге. Спорт, отдых и развлечения для всей семьи.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="halls.html">Залы</a></li>
+                        <li><a href="products.html">Товары</a></li>
+                        <li><a href="trainers.html">Тренеры</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i>+7 (987) 346-72-52</li>
+                        <li><i class="fas fa-envelope"></i> info@jumpman-orenburg.ru</li>
+                        <li><i class="fas fa-clock"></i> Пн-Вс: 9:00-22:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Jumpman Orenburg</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal order-modal" id="orderModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Оформление заказа</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="orderName">Имя *</label>
+                        <input type="text" id="orderName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="orderPhone">Телефон *</label>
+                        <input type="tel" id="orderPhone" required placeholder="+7 (___) ___-__-__">
+                    </div>
+                    <div class="form-group">
+                        <label for="orderEmail">Email</label>
+                        <input type="email" id="orderEmail" placeholder="example@mail.ru">
+                    </div>
+                    <div class="form-group">
+                        <label for="orderDelivery">Способ доставки *</label>
+                        <select id="orderDelivery" required>
+                            <option value="">Выберите доставку</option>
+                            <option value="Озон">Озон</option>
+                            <option value="СДЭК">СДЭК</option>
+                            <option value="ТК КИТ">ТК КИТ</option>
+                            <option value="Самовывоз">Самовывоз (Москва)</option>
+                        </select>
+                        <small>Производство в Москве</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="orderComment">Комментарий к заказу</label>
+                        <textarea id="orderComment" rows="3" placeholder="Дополнительные пожелания..."></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-outline" id="cancelOrder">Отмена</button>
+                <button class="btn btn-primary" id="submitOrder">Отправить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="order-confirmation" id="orderConfirmation">
+        <div class="confirmation-content">
+            <div class="confirmation-icon">
+                <i class="fas fa-check"></i>
+            </div>
+            <h2>Заказ оформлен!</h2>
+            <p>Ваш заказ успешно отправлен. Мы свяжемся с вами в ближайшее время для подтверждения.</p>
+            <p>Номер вашего заказа: <strong id="orderNumber">#0001</strong></p>
+            <button class="btn btn-primary" id="closeConfirmation">Отлично!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
